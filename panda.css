@@ -1,0 +1,23 @@
+div { 
+    background: rgb(153, 130, 237); 
+    display: block;
+}
+span { 
+    color: rgba(211, 255, 249, 0.5); 
+    display : inline;
+}
+span { background: hsl(240, 81%, 75%); }
+
+.winter { 
+    color: hsl(120, 11%, 38%); 
+    font-weight: bold;}
+
+.panda {
+    padding: 8px;
+    border: 2px solid #ae3232;
+}
+
+#greentext {
+    background: rgb(44, 44, 44);
+    padding: 2px 4px;
+}
