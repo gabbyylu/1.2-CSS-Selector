@@ -1,15 +1,15 @@
 div { 
-    background: rgb(153, 130, 237); 
+    background: rgb(165, 149, 221); 
     display: block;
 }
 span { 
-    color: rgba(211, 255, 249, 0.5); 
+    color: rgba(1, 5, 17, 0.5); 
     display : inline;
 }
 span { background: hsl(240, 81%, 75%); }
 
-.winter { 
-    color: hsl(120, 11%, 38%); 
+.PANDA { 
+    color: hsl(210, 54%, 73%); 
     font-weight: bold;}
 
 .panda {
@@ -17,7 +17,7 @@ span { background: hsl(240, 81%, 75%); }
     border: 2px solid #ae3232;
 }
 
-#greentext {
-    background: rgb(44, 44, 44);
+#darkblue {
+    background: rgb(15, 40, 150);
     padding: 2px 4px;
 }
